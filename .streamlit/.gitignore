@@ -1,0 +1,23 @@
+
+.venv/
+.venv-1/
+venv/
+__pycache__/
+*.pyc
+
+.env
+.env.*
+!.env.example
+secrets.toml
+fyers_access_token.txt
+token.txt
+credentials.json
+
+.DS_Store
+.ipynb_checkpoints/
+*.log
+fyersRequests.log
+# Streamlit secrets
+.streamlit/secrets.toml
+.streamlit/.env
+fyersRequests.log

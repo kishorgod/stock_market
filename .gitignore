@@ -1,0 +1,24 @@
+
+# Python environments
+.venv/
+.venv-1/
+venv/
+__pycache__/
+*.pyc
+
+# FYERS credentials and secrets
+.env
+.env.*
+!.env.example
+fyers_access_token.txt
+token.txt
+credentials.json
+secrets.toml
+.streamlit/secrets.toml
+
+# Logs
+*.log
+
+# Temporary files
+.DS_Store
+.ipynb_checkpoints/
