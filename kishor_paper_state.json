@@ -1,0 +1,51 @@
+{
+  "Nifty 50|5m": {
+    "last_bar": "2026-12-14 15:35:00",
+    "pending": {},
+    "open": {},
+    "cancelled": {},
+    "notes": {},
+    "cancel_history": [
+      {
+        "time": "2026-12-11 10:30:00",
+        "strategy": "SWING",
+        "reason": "MISSED \u2014 entry gapped 8.2 points beyond trigger, over the 8.1-point chase limit"
+      }
+    ]
+  },
+  "Nifty 50|30m": {
+    "last_bar": "2026-12-14 15:15:00",
+    "pending": {},
+    "open": {},
+    "cancelled": {},
+    "notes": {}
+  },
+  "Nifty 50|15m": {
+    "last_bar": "2026-12-14 15:30:00",
+    "pending": {},
+    "open": {},
+    "cancelled": {},
+    "notes": {}
+  },
+  "SENSEX|5m": {
+    "last_bar": "2026-12-14 11:40:00",
+    "pending": {},
+    "open": {},
+    "cancelled": {},
+    "notes": {}
+  },
+  "SENSEX|30m": {
+    "last_bar": "2026-12-14 11:15:00",
+    "pending": {},
+    "open": {},
+    "cancelled": {},
+    "notes": {}
+  },
+  "SENSEX|15m": {
+    "last_bar": "2026-12-14 11:30:00",
+    "pending": {},
+    "open": {},
+    "cancelled": {},
+    "notes": {}
+  }
+}
